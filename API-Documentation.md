@@ -18,5 +18,5 @@ With these API endpoints it is possible to...
      - DST
 
 ## Notes
-All API requests must be as `POST` and supply `Content-Type` with `application/json`.  
+All API requests must be use the `POST` method and supply `Content-Type` with `application/json`.  
 Failure to do so will result in a HTTP/404 response. 
